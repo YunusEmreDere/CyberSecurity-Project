@@ -10,6 +10,7 @@ source venv/bin/activate
 ```code
 pip install -r requirements.txt
 ```
+##### Gerekli kütüphane isimleri requirements.txt dosyası içine mevcuttaki gibi yazılmalıdır!
 
 ## Dosyayı Çalıştırma (Sudo ile)
 ```code
