@@ -1,0 +1,6 @@
+scapy
+pymanuf
+# scapy için ekstra gerekli olabilecekler:
+numpy
+# windows için gerekirse:
+# pcapy
