@@ -1,6 +1,9 @@
 import sys
 from network_scanner import Scan
 from detect_os import os_detect_with_ttl
+from port_scanner import port_scan_menu
+from banner_grabber import banner_grab_menu
+import os
 
 def scan(dest_ip):
     """ Ağdaki cihazları tarar ve OS tespiti yapar"""
@@ -80,6 +83,9 @@ def only_network_scan():
         case _:
             print("[!] Hatalı Seçim")
 
+def combined_scan_menu():
+    print(f"\n[+] Tam keşif aracı başlatılıyor...")
+    os.system("python3 combined_scan.py")
 
 
 def ana_menu():
@@ -91,7 +97,10 @@ def ana_menu():
         print("1. Ağ Tara + OS Tespit (Birlikte)")
         print("2. Sadece Ağ Tara")
         print("3. Sadece OS Tespit (Tek IP)")
-        print("4. Çıkış")
+        print("4. Port Tarama (Hızlı)")
+        print("5. Banner Grabber")
+        print("6. AÇık Port + Banner Grabber")
+        print("7. Çıkış")
         print("-" * 50)
         
         try:
@@ -127,6 +136,15 @@ def ana_menu():
                 only_os_detect()
             
             case 4:
+                port_scan_menu()
+            
+            case 5:
+                banner_grab_menu()
+
+            case 6:
+                combined_scan_menu()
+
+            case 7:
                 print("\n[+] Programdan çıkılıyor...")
                 break
             
